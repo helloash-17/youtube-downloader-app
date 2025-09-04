@@ -1,0 +1,9 @@
+# Ignore the Python virtual environment folder
+venv/
+
+# Ignore the downloads folder (optional but recommended)
+downloads/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
